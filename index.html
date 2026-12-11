@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CyberSafe Quiz - 20 randomised cyber safety questions for early learning educators and families, covering phishing, passwords, children's photos, privacy and more." />
+    <meta name="author" content="Kit Leong" />
+    <title>CyberSafe Quiz | Cyber Safety for Early Learning</title>
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+
+    <!-- ── Site Header ──────────────────────────────────────────────── -->
+    <header class="site-header" role="banner">
+      <p class="site-logo">Cyber<span>Safe</span></p>
+    </header>
+
+    <!-- ── App container ────────────────────────────────────────────── -->
+    <main id="app" role="main">
+
+      <!-- ══════════════════════════════════════════════════
+           SCREEN 1: HOME
+      ══════════════════════════════════════════════════ -->
+      <section id="home-screen" class="screen" aria-label="Home screen">
+        <div class="card">
+
+          <div class="hero">
+            <div class="hero-icon" aria-hidden="true">🛡️</div>
+            <h1>Cyber Safety for<br /><em>Early Learning</em></h1>
+            <p class="hero-subtitle">
+              20 randomised questions to help educators and families
+              protect children's information and stay safe online.
+            </p>
+
+            <!-- Stats chips -->
+            <div class="stats-row" aria-label="Quiz statistics">
+              <span class="stat-chip">
+                <span class="chip-icon" aria-hidden="true">❓</span>
+                20 Questions
+              </span>
+              <span class="stat-chip">
+                <span class="chip-icon" aria-hidden="true">🔀</span>
+                Randomised order
+              </span>
+              <span class="stat-chip">
+                <span class="chip-icon" aria-hidden="true">⚡</span>
+                Instant feedback
+              </span>
+              <span class="stat-chip">
+                <span class="chip-icon" aria-hidden="true">📊</span>
+                Scored results
+              </span>
+            </div>
+
+            <!-- Action buttons -->
+            <div class="btn-row">
+              <button id="btn-start" class="btn btn-primary btn-lg" aria-label="Start the quiz">
+                Start Quiz →
+              </button>
+              <button id="btn-howto" class="btn btn-secondary btn-lg" aria-label="How to take the quiz">
+                How To Play
+              </button>
+            </div>
+          </div>
+
+          <!-- Topics preview -->
+          <div class="topics-section">
+            <h3>Topics covered</h3>
+            <div class="topics-grid" role="list" aria-label="Quiz topics">
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Phishing &amp; Scam Emails</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Passwords &amp; Multi-factor Login</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Children's Photos &amp; Consent</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Privacy &amp; Data Breaches</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Safe Wi-Fi &amp; Shared Devices</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Ransomware &amp; Backups</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Staff Access &amp; Updates</div>
+              <div class="topic-chip" role="listitem"><span class="topic-dot" aria-hidden="true"></span>Reporting Scams</div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════════════
+           SCREEN 2: HOW TO
+      ══════════════════════════════════════════════════ -->
+      <section id="howto-screen" class="screen" aria-label="How to play screen">
+        <div class="card">
+
+          <div class="howto-header">
+            <span aria-hidden="true" style="font-size:1.5rem;">📖</span>
+            <h2>How To Play</h2>
+          </div>
+
+          <ol class="steps-list" aria-label="Steps for taking the quiz">
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div class="step-content">
+                <h4>Start the Quiz</h4>
+                <p>Click <strong>Start Quiz</strong> on the home screen. Your 20 questions will be loaded in a random order — no two sessions are the same!</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div class="step-content">
+                <h4>Read Each Question</h4>
+                <p>Each question will display its type (Multiple Choice, True/False, or Fill in the Blank) along with a set of answer options to choose from.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">3</span>
+              <div class="step-content">
+                <h4>Select Your Answer</h4>
+                <p>Click on the option you believe is correct. Your selection will be highlighted and you will receive instant feedback showing whether you were right or wrong, along with an explanation.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">4</span>
+              <div class="step-content">
+                <h4>Navigate Questions</h4>
+                <p>Use the <strong>Next</strong> button to move forward and the <strong>Previous</strong> button to review earlier questions. You can change your answer by going back before you reach the end.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <span class="step-num" aria-hidden="true">5</span>
+              <div class="step-content">
+                <h4>Submit &amp; View Results</h4>
+                <p>On the final question, click <strong>Submit Quiz</strong> to see your score, grade, and a full review of every question with the correct answers and explanations.</p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Question type info -->
+          <div class="question-types-info">
+            <h3>Question Types</h3>
+            <div class="type-pills">
+              <span class="type-badge type-multiple-choice">Multiple Choice</span>
+              <span class="type-badge type-true-false">True / False</span>
+              <span class="type-badge type-fill-blank">Fill in the Blank</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 2rem; display: flex; justify-content: center;">
+            <button id="btn-back" class="btn btn-primary" aria-label="Go back to home screen">
+              ← Back to Home
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════════════
+           SCREEN 3: QUIZ
+      ══════════════════════════════════════════════════ -->
+      <section id="quiz-screen" class="screen" aria-label="Quiz screen">
+        <div class="card">
+
+          <!-- Progress -->
+          <div class="progress-area" role="region" aria-label="Quiz progress">
+            <div class="progress-meta">
+              <span id="question-counter" aria-live="polite">Question 1 of 20</span>
+              <span id="progress-label" aria-live="polite">0 / 20 answered</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Quiz progress">
+              <div id="progress-fill"></div>
+            </div>
+          </div>
+
+          <!-- Type badge -->
+          <span id="question-type-badge" class="type-badge type-multiple-choice" aria-label="Question type">Multiple Choice</span>
+
+          <!-- Question -->
+          <p id="question-text" aria-live="polite">Loading question...</p>
+
+          <!-- Options -->
+          <div id="options-container" role="group" aria-label="Answer options"></div>
+
+          <!-- Feedback -->
+          <div id="feedback-box" class="feedback-box hidden" role="alert" aria-live="assertive">
+            <span id="feedback-icon" aria-hidden="true"></span>
+            <div>
+              <p id="feedback-title"></p>
+              <p id="feedback-text"></p>
+            </div>
+          </div>
+
+          <!-- Navigation -->
+          <nav class="nav-buttons" aria-label="Question navigation">
+            <button id="btn-prev" class="btn btn-ghost" aria-label="Previous question" disabled>
+              ← Prev
+            </button>
+            <button id="btn-next" class="btn btn-primary" aria-label="Next question" disabled>
+              Next →
+            </button>
+          </nav>
+
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════════════
+           SCREEN 4: RESULTS
+      ══════════════════════════════════════════════════ -->
+      <section id="results-screen" class="screen" aria-label="Results screen">
+        <div class="card">
+
+          <div class="results-header">
+            <h2>Quiz Complete! 🎉</h2>
+            <p>Here's how you did on the Cyber Safety Quiz</p>
+          </div>
+
+          <!-- Score ring -->
+          <div class="score-ring-wrapper" role="img" aria-label="Score ring">
+            <svg class="score-ring" width="160" height="160" viewBox="0 0 120 120" aria-hidden="true">
+              <circle id="score-ring-bg"   cx="60" cy="60" r="54" />
+              <circle id="score-ring-fill" cx="60" cy="60" r="54" />
+            </svg>
+            <div class="score-ring-inner">
+              <span id="final-score" aria-live="polite">— / —</span>
+              <span id="final-percentage" aria-live="polite">—%</span>
+            </div>
+          </div>
+
+          <!-- Grade -->
+          <div class="grade-row">
+            <span id="final-grade" class="grade-badge grade-a" aria-live="polite">—</span>
+          </div>
+          <p id="result-message" aria-live="polite"></p>
+
+          <!-- Restart buttons -->
+          <div class="result-actions">
+            <button id="btn-restart" class="btn btn-primary btn-lg" aria-label="Restart the quiz">
+              🔄 Try Again
+            </button>
+          </div>
+
+          <!-- Review section -->
+          <div class="review-section">
+            <h3>Full Review</h3>
+            <div id="review-container" role="list" aria-label="Question review"></div>
+          </div>
+
+          <div style="margin-top: 2rem; display: flex; justify-content: center;">
+            <button id="btn-restart-bottom" class="btn btn-secondary" aria-label="Restart quiz from bottom of results">
+              ← Start Over
+            </button>
+          </div>
+
+        </div>
+      </section>
+
+    </main><!-- /#app -->
+
+    <!-- ── Site Footer ──────────────────────────────────────────────── -->
+    <footer class="site-footer" role="contentinfo">
+      <p>CyberSafe Quiz &copy; 2026 &middot; Built with HTML, CSS &amp; JavaScript &middot;
+        <a href="https://github.com/Weikitleong" target="_blank" rel="noopener noreferrer">GitHub: Weikitleong</a>
+      </p>
+    </footer>
+
+    <!-- ── Scripts (questions must load before quiz engine) ──────────── -->
+    <script src="assets/js/questions.js"></script>
+    <script src="assets/js/quiz.js"></script>
+
+  </body>
+</html>
